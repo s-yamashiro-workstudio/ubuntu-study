@@ -41,5 +41,13 @@ AI（LLM）を活用して仮説検証を行い、標準的なデバイス再ス
   - `docker run hello-world` によるコンテナの生成・起動テスト
   - `docker images`（イメージ一覧）および `docker ps -a`（コンテナ一覧）による状態確認
   - `docker rm` による不要コンテナの削除と、イメージの再利用性を確認
+## 5. セキュリティ設定（UFWファイアウォール有効化）
+
+- **導入・設定ツール**: `ufw`（Uncomplicated Firewall）
+- **適用した基本ポリシー**:
+  - `sudo ufw default deny incoming`（外部からの不要な着信通信をすべて遮断）
+  - `sudo ufw default allow outgoing`（内部からの発信通信をすべて許可）
+  - `sudo ufw enable` により有効化（OS起動時の自動有効化も設定完了）
+- **状態確認**: `sudo ufw status verbose` にて `アクティブ` および `ロギング: on (low)` を確認済み
 
 
