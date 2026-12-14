@@ -49,5 +49,9 @@ AI（LLM）を活用して仮説検証を行い、標準的なデバイス再ス
   - `sudo ufw default allow outgoing`（内部からの発信通信をすべて許可）
   - `sudo ufw enable` により有効化（OS起動時の自動有効化も設定完了）
 - **状態確認**: `sudo ufw status verbose` にて `アクティブ` および `ロギング: on (low)` を確認済み
+## ネットワーク基礎コマンドの学習
+- `ip a` : 自分のPCのIPアドレスやネットワーク窓口（wlp3s0, docker0など）を確認する
+- `ping -c 4 8.8.8.8` : 相手（Google DNS）と通信がつながっているか確認する
+- `ss -tuln` : 自分のPCで待ち受けているポート番号（53番DNS、80番HTTPなど）を確認する
 
 
