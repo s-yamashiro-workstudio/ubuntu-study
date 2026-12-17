@@ -55,3 +55,12 @@ AI（LLM）を活用して仮説検証を行い、標準的なデバイス再ス
 - `ss -tuln` : 自分のPCで待ち受けているポート番号（53番DNS、80番HTTPなど）を確認する
 
 
+
+---
+
+## カテゴリ別マニュアル目次
+- **Linux・サーバ (`01_linux-server`)**
+- **ネットワーク (`02_network`)**
+- **セキュリティ (`03_security`)**
+- **日常のPC業務効率化 (`04_pc-efficiency`)**
+  - [Windowsで認識されないUSBをLinuxコマンドでNTFS初期化する手順](./04_pc-efficiency/usb-format-ntfs.md)
